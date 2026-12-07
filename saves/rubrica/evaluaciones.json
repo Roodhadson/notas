@@ -1,0 +1,1105 @@
+{
+  "2D::leones_cosmicos::Angel": {
+    "key": "2D::leones_cosmicos::Angel",
+    "section": "2D",
+    "teamId": "leones_cosmicos",
+    "playerName": "Angel",
+    "scores": {
+      "respuestas": 3,
+      "reglas": 1,
+      "equipo": 2,
+      "orden": 2,
+      "uniforme": 1,
+      "respeto": 3
+    },
+    "total": 12,
+    "updatedAt": "2026-12-02T02:06:00.197Z"
+  },
+  "4A::leones_cosmicos::Anthuan": {
+    "key": "4A::leones_cosmicos::Anthuan",
+    "section": "4A",
+    "teamId": "leones_cosmicos",
+    "playerName": "Anthuan",
+    "scores": {
+      "respuestas": 4,
+      "reglas": 0,
+      "equipo": 0,
+      "orden": 0,
+      "uniforme": 0,
+      "respeto": 0
+    },
+    "total": 4,
+    "updatedAt": "2026-12-02T02:15:57.432Z"
+  },
+  "4A::lobos_misteriosos::Jeanpier": {
+    "key": "4A::lobos_misteriosos::Jeanpier",
+    "section": "4A",
+    "teamId": "lobos_misteriosos",
+    "playerName": "Jeanpier",
+    "cedula": "33813830",
+    "scores": {
+      "respuestas": 10,
+      "reglas": 1,
+      "equipo": 3,
+      "orden": 2,
+      "uniforme": 1,
+      "respeto": 3
+    },
+    "total": 20,
+    "updatedAt": "2026-12-06T13:43:57.498Z"
+  },
+  "4A::lobos_misteriosos::Neiruska": {
+    "key": "4A::lobos_misteriosos::Neiruska",
+    "section": "4A",
+    "teamId": "lobos_misteriosos",
+    "playerName": "Neiruska",
+    "cedula": "33699163",
+    "scores": {
+      "respuestas": 10,
+      "reglas": 1,
+      "equipo": 3,
+      "orden": 2,
+      "uniforme": 1,
+      "respeto": 3
+    },
+    "total": 20,
+    "updatedAt": "2026-12-06T13:45:13.347Z"
+  },
+  "4A::lobos_misteriosos::Steffany": {
+    "key": "4A::lobos_misteriosos::Steffany",
+    "section": "4A",
+    "teamId": "lobos_misteriosos",
+    "playerName": "Steffany",
+    "cedula": "34174024",
+    "scores": {
+      "respuestas": 10,
+      "reglas": 1,
+      "equipo": 3,
+      "orden": 2,
+      "uniforme": 1,
+      "respeto": 3
+    },
+    "total": 20,
+    "updatedAt": "2026-12-06T13:45:26.245Z"
+  },
+  "4A::lobos_misteriosos::Yaxander": {
+    "key": "4A::lobos_misteriosos::Yaxander",
+    "section": "4A",
+    "teamId": "lobos_misteriosos",
+    "playerName": "Yaxander",
+    "cedula": "34903059",
+    "scores": {
+      "respuestas": 10,
+      "reglas": 1,
+      "equipo": 3,
+      "orden": 2,
+      "uniforme": 1,
+      "respeto": 3
+    },
+    "total": 20,
+    "updatedAt": "2026-12-06T13:45:37.832Z"
+  },
+  "4A::leones_cosmicos::Drusneily": {
+    "key": "4A::leones_cosmicos::Drusneily",
+    "section": "4A",
+    "teamId": "leones_cosmicos",
+    "playerName": "Drusneily",
+    "cedula": "34345652",
+    "scores": {
+      "respuestas": 8,
+      "reglas": 1,
+      "equipo": 3,
+      "orden": 2,
+      "uniforme": 1,
+      "respeto": 3
+    },
+    "total": 18,
+    "updatedAt": "2026-12-07T14:20:25.834Z"
+  },
+  "4A::leones_cosmicos::Mariana": {
+    "key": "4A::leones_cosmicos::Mariana",
+    "section": "4A",
+    "teamId": "leones_cosmicos",
+    "playerName": "Mariana",
+    "cedula": "34449022",
+    "scores": {
+      "respuestas": 8,
+      "reglas": 1,
+      "equipo": 3,
+      "orden": 2,
+      "uniforme": 1,
+      "respeto": 3
+    },
+    "total": 18,
+    "updatedAt": "2026-12-07T14:20:33.200Z"
+  },
+  "4A::leones_cosmicos::Samuel": {
+    "key": "4A::leones_cosmicos::Samuel",
+    "section": "4A",
+    "teamId": "leones_cosmicos",
+    "playerName": "Samuel",
+    "cedula": "34768040",
+    "scores": {
+      "respuestas": 6,
+      "reglas": 1,
+      "equipo": 3,
+      "orden": 2,
+      "uniforme": 1,
+      "respeto": 3
+    },
+    "total": 16,
+    "updatedAt": "2026-12-07T14:20:40.836Z"
+  },
+  "4A::titanes_rocosos::Albeiris": {
+    "key": "4A::titanes_rocosos::Albeiris",
+    "section": "4A",
+    "teamId": "titanes_rocosos",
+    "playerName": "Albeiris",
+    "cedula": "34104684",
+    "scores": {
+      "respuestas": 3,
+      "reglas": 1,
+      "equipo": 3,
+      "orden": 2,
+      "uniforme": 1,
+      "respeto": 3
+    },
+    "total": 13,
+    "updatedAt": "2026-12-06T13:55:16.996Z"
+  },
+  "4A::titanes_rocosos::Dayerlin": {
+    "key": "4A::titanes_rocosos::Dayerlin",
+    "section": "4A",
+    "teamId": "titanes_rocosos",
+    "playerName": "Dayerlin",
+    "cedula": "33813098",
+    "scores": {
+      "respuestas": 8,
+      "reglas": 1,
+      "equipo": 3,
+      "orden": 2,
+      "uniforme": 1,
+      "respeto": 3
+    },
+    "total": 18,
+    "updatedAt": "2026-12-06T13:56:51.641Z"
+  },
+  "4A::titanes_rocosos::Sebastian P": {
+    "key": "4A::titanes_rocosos::Sebastian P",
+    "section": "4A",
+    "teamId": "titanes_rocosos",
+    "playerName": "Sebastian P",
+    "cedula": "35116176",
+    "scores": {
+      "respuestas": 8,
+      "reglas": 1,
+      "equipo": 3,
+      "orden": 2,
+      "uniforme": 1,
+      "respeto": 3
+    },
+    "total": 18,
+    "updatedAt": "2026-12-06T13:57:26.180Z"
+  },
+  "4A::titanes_rocosos::SEBASTIAN": {
+    "key": "4A::titanes_rocosos::SEBASTIAN",
+    "section": "4A",
+    "teamId": "titanes_rocosos",
+    "playerName": "SEBASTIAN",
+    "cedula": "33898617",
+    "scores": {
+      "respuestas": 8,
+      "reglas": 1,
+      "equipo": 3,
+      "orden": 2,
+      "uniforme": 1,
+      "respeto": 3
+    },
+    "total": 18,
+    "updatedAt": "2026-12-06T13:58:20.368Z"
+  },
+  "4A::Vortex::Anthuan": {
+    "key": "4A::Vortex::Anthuan",
+    "section": "4A",
+    "teamId": "Vortex",
+    "playerName": "Anthuan",
+    "cedula": "34957415",
+    "scores": {
+      "respuestas": 8,
+      "reglas": 1,
+      "equipo": 3,
+      "orden": 2,
+      "uniforme": 1,
+      "respeto": 3
+    },
+    "total": 18,
+    "updatedAt": "2026-12-07T14:14:58.789Z"
+  },
+  "4A::Vortex::Dubraska": {
+    "key": "4A::Vortex::Dubraska",
+    "section": "4A",
+    "teamId": "Vortex",
+    "playerName": "Dubraska",
+    "cedula": "33948850",
+    "scores": {
+      "respuestas": 8,
+      "reglas": 1,
+      "equipo": 3,
+      "orden": 2,
+      "uniforme": 1,
+      "respeto": 3
+    },
+    "total": 18,
+    "updatedAt": "2026-12-06T14:18:20.228Z"
+  },
+  "4A::Vortex::Isabella": {
+    "key": "4A::Vortex::Isabella",
+    "section": "4A",
+    "teamId": "Vortex",
+    "playerName": "Isabella",
+    "cedula": "33899016",
+    "scores": {
+      "respuestas": 6,
+      "reglas": 1,
+      "equipo": 3,
+      "orden": 2,
+      "uniforme": 1,
+      "respeto": 3
+    },
+    "total": 16,
+    "updatedAt": "2026-12-06T14:19:25.387Z"
+  },
+  "4A::Vortex::Yanmary": {
+    "key": "4A::Vortex::Yanmary",
+    "section": "4A",
+    "teamId": "Vortex",
+    "playerName": "Yanmary",
+    "cedula": "34173544",
+    "scores": {
+      "respuestas": 10,
+      "reglas": 1,
+      "equipo": 3,
+      "orden": 2,
+      "uniforme": 1,
+      "respeto": 3
+    },
+    "total": 20,
+    "updatedAt": "2026-12-06T14:19:55.687Z"
+  },
+  "4C::leones_cosmicos::Alexandra": {
+    "key": "4C::leones_cosmicos::Alexandra",
+    "section": "4C",
+    "teamId": "leones_cosmicos",
+    "playerName": "Alexandra",
+    "cedula": "34035541",
+    "scores": {
+      "respuestas": 6,
+      "reglas": 1,
+      "equipo": 3,
+      "orden": 2,
+      "uniforme": 1,
+      "respeto": 3
+    },
+    "total": 16,
+    "updatedAt": "2026-12-06T18:22:24.601Z"
+  },
+  "4C::leones_cosmicos::Andrea": {
+    "key": "4C::leones_cosmicos::Andrea",
+    "section": "4C",
+    "teamId": "leones_cosmicos",
+    "playerName": "Andrea",
+    "cedula": "34035668",
+    "scores": {
+      "respuestas": 8,
+      "reglas": 1,
+      "equipo": 3,
+      "orden": 2,
+      "uniforme": 1,
+      "respeto": 3
+    },
+    "total": 18,
+    "updatedAt": "2026-12-06T18:23:14.012Z"
+  },
+  "4C::leones_cosmicos::Wilfredo": {
+    "key": "4C::leones_cosmicos::Wilfredo",
+    "section": "4C",
+    "teamId": "leones_cosmicos",
+    "playerName": "Wilfredo",
+    "cedula": "34174072",
+    "scores": {
+      "respuestas": 4,
+      "reglas": 1,
+      "equipo": 3,
+      "orden": 2,
+      "uniforme": 1,
+      "respeto": 3
+    },
+    "total": 14,
+    "updatedAt": "2026-12-06T18:23:57.497Z"
+  },
+  "4C::titanes_rocosos::Jesus": {
+    "key": "4C::titanes_rocosos::Jesus",
+    "section": "4C",
+    "teamId": "titanes_rocosos",
+    "playerName": "Jesus",
+    "cedula": "34360721",
+    "scores": {
+      "respuestas": 6,
+      "reglas": 1,
+      "equipo": 1,
+      "orden": 2,
+      "uniforme": 1,
+      "respeto": 3
+    },
+    "total": 14,
+    "updatedAt": "2026-12-06T18:24:56.318Z"
+  },
+  "4C::titanes_rocosos::Santiago": {
+    "key": "4C::titanes_rocosos::Santiago",
+    "section": "4C",
+    "teamId": "titanes_rocosos",
+    "playerName": "Santiago",
+    "cedula": "35116175",
+    "scores": {
+      "respuestas": 4,
+      "reglas": 1,
+      "equipo": 1,
+      "orden": 2,
+      "uniforme": 1,
+      "respeto": 3
+    },
+    "total": 12,
+    "updatedAt": "2026-12-06T18:25:38.901Z"
+  },
+  "4C::titanes_rocosos::Wisthon": {
+    "key": "4C::titanes_rocosos::Wisthon",
+    "section": "4C",
+    "teamId": "titanes_rocosos",
+    "playerName": "Wisthon",
+    "cedula": "34958213",
+    "scores": {
+      "respuestas": 8,
+      "reglas": 1,
+      "equipo": 1,
+      "orden": 2,
+      "uniforme": 0,
+      "respeto": 3
+    },
+    "total": 15,
+    "updatedAt": "2026-12-06T18:26:26.151Z"
+  },
+  "4C::lobos_misteriosos::Jesus O": {
+    "key": "4C::lobos_misteriosos::Jesus O",
+    "section": "4C",
+    "teamId": "lobos_misteriosos",
+    "playerName": "Jesus O",
+    "cedula": "33949070",
+    "scores": {
+      "respuestas": 10,
+      "reglas": 1,
+      "equipo": 3,
+      "orden": 2,
+      "uniforme": 1,
+      "respeto": 3
+    },
+    "total": 20,
+    "updatedAt": "2026-12-06T18:44:01.029Z"
+  },
+  "4C::lobos_misteriosos::Jose Andres": {
+    "key": "4C::lobos_misteriosos::Jose Andres",
+    "section": "4C",
+    "teamId": "lobos_misteriosos",
+    "playerName": "Jose Andres",
+    "cedula": "34035225",
+    "scores": {
+      "respuestas": 10,
+      "reglas": 1,
+      "equipo": 3,
+      "orden": 2,
+      "uniforme": 0,
+      "respeto": 2
+    },
+    "total": 18,
+    "updatedAt": "2026-12-06T18:45:02.837Z"
+  },
+  "4C::lobos_misteriosos::Maikol": {
+    "key": "4C::lobos_misteriosos::Maikol",
+    "section": "4C",
+    "teamId": "lobos_misteriosos",
+    "playerName": "Maikol",
+    "cedula": "34096747",
+    "scores": {
+      "respuestas": 10,
+      "reglas": 1,
+      "equipo": 3,
+      "orden": 2,
+      "uniforme": 1,
+      "respeto": 3
+    },
+    "total": 20,
+    "updatedAt": "2026-12-07T16:16:18.738Z"
+  },
+  "4C::rinoflash::Gricel": {
+    "key": "4C::rinoflash::Gricel",
+    "section": "4C",
+    "teamId": "rinoflash",
+    "playerName": "Gricel",
+    "cedula": "34902974",
+    "scores": {
+      "respuestas": 6,
+      "reglas": 1,
+      "equipo": 1,
+      "orden": 2,
+      "uniforme": 1,
+      "respeto": 3
+    },
+    "total": 14,
+    "updatedAt": "2026-12-06T18:47:15.343Z"
+  },
+  "4C::rinoflash::Hilari": {
+    "key": "4C::rinoflash::Hilari",
+    "section": "4C",
+    "teamId": "rinoflash",
+    "playerName": "Hilari",
+    "cedula": "34104618",
+    "scores": {
+      "respuestas": 6,
+      "reglas": 1,
+      "equipo": 1,
+      "orden": 2,
+      "uniforme": 1,
+      "respeto": 3
+    },
+    "total": 14,
+    "updatedAt": "2026-12-06T18:48:04.015Z"
+  },
+  "4C::rinoflash::Leimar": {
+    "key": "4C::rinoflash::Leimar",
+    "section": "4C",
+    "teamId": "rinoflash",
+    "playerName": "Leimar",
+    "cedula": "34903049",
+    "scores": {
+      "respuestas": 6,
+      "reglas": 1,
+      "equipo": 1,
+      "orden": 2,
+      "uniforme": 1,
+      "respeto": 3
+    },
+    "total": 14,
+    "updatedAt": "2026-12-06T18:48:45.820Z"
+  },
+  "4C::Vortex::Cynthia": {
+    "key": "4C::Vortex::Cynthia",
+    "section": "4C",
+    "teamId": "Vortex",
+    "playerName": "Cynthia",
+    "cedula": "34768217",
+    "scores": {
+      "respuestas": 4,
+      "reglas": 1,
+      "equipo": 1,
+      "orden": 2,
+      "uniforme": 1,
+      "respeto": 3
+    },
+    "total": 12,
+    "updatedAt": "2026-12-06T18:49:53.587Z"
+  },
+  "4C::Vortex::Elianny": {
+    "key": "4C::Vortex::Elianny",
+    "section": "4C",
+    "teamId": "Vortex",
+    "playerName": "Elianny",
+    "cedula": "33813771",
+    "scores": {
+      "respuestas": 2,
+      "reglas": 1,
+      "equipo": 1,
+      "orden": 2,
+      "uniforme": 1,
+      "respeto": 3
+    },
+    "total": 10,
+    "updatedAt": "2026-12-06T18:50:29.416Z"
+  },
+  "4C::Vortex::Maria": {
+    "key": "4C::Vortex::Maria",
+    "section": "4C",
+    "teamId": "Vortex",
+    "playerName": "Maria",
+    "cedula": "35047316",
+    "scores": {
+      "respuestas": 6,
+      "reglas": 1,
+      "equipo": 1,
+      "orden": 2,
+      "uniforme": 1,
+      "respeto": 3
+    },
+    "total": 14,
+    "updatedAt": "2026-12-06T18:51:01.916Z"
+  },
+  "4C::Vortex::Yesleymar": {
+    "key": "4C::Vortex::Yesleymar",
+    "section": "4C",
+    "teamId": "Vortex",
+    "playerName": "Yesleymar",
+    "cedula": "34265709",
+    "scores": {
+      "respuestas": 10,
+      "reglas": 1,
+      "equipo": 1,
+      "orden": 2,
+      "uniforme": 1,
+      "respeto": 3
+    },
+    "total": 18,
+    "updatedAt": "2026-12-06T18:51:41.281Z"
+  },
+  "4B::leones_cosmicos::Elixmael": {
+    "key": "4B::leones_cosmicos::Elixmael",
+    "section": "4B",
+    "teamId": "leones_cosmicos",
+    "playerName": "Elixmael",
+    "cedula": "36934102",
+    "scores": {
+      "respuestas": 8,
+      "reglas": 0,
+      "equipo": 1,
+      "orden": 0,
+      "uniforme": 0,
+      "respeto": 2
+    },
+    "total": 11,
+    "updatedAt": "2026-12-06T22:25:35.687Z"
+  },
+  "4B::leones_cosmicos::Emely": {
+    "key": "4B::leones_cosmicos::Emely",
+    "section": "4B",
+    "teamId": "leones_cosmicos",
+    "playerName": "Emely",
+    "cedula": "33948918",
+    "scores": {
+      "respuestas": 9,
+      "reglas": 1,
+      "equipo": 1,
+      "orden": 2,
+      "uniforme": 1,
+      "respeto": 3
+    },
+    "total": 17,
+    "updatedAt": "2026-12-06T19:40:50.719Z"
+  },
+  "4B::leones_cosmicos::Jhuliana": {
+    "key": "4B::leones_cosmicos::Jhuliana",
+    "section": "4B",
+    "teamId": "leones_cosmicos",
+    "playerName": "Jhuliana",
+    "cedula": "34104633",
+    "scores": {
+      "respuestas": 9,
+      "reglas": 1,
+      "equipo": 1,
+      "orden": 2,
+      "uniforme": 1,
+      "respeto": 3
+    },
+    "total": 17,
+    "updatedAt": "2026-12-06T19:40:55.772Z"
+  },
+  "4B::titanes_rocosos::Felixcardo": {
+    "key": "4B::titanes_rocosos::Felixcardo",
+    "section": "4B",
+    "teamId": "titanes_rocosos",
+    "playerName": "Felixcardo",
+    "cedula": "36201423",
+    "scores": {
+      "respuestas": 8,
+      "reglas": 1,
+      "equipo": 3,
+      "orden": 1,
+      "uniforme": 1,
+      "respeto": 1
+    },
+    "total": 15,
+    "updatedAt": "2026-12-06T19:42:11.361Z"
+  },
+  "4B::titanes_rocosos::Luis": {
+    "key": "4B::titanes_rocosos::Luis",
+    "section": "4B",
+    "teamId": "titanes_rocosos",
+    "playerName": "Luis",
+    "cedula": "33813294",
+    "scores": {
+      "respuestas": 8,
+      "reglas": 1,
+      "equipo": 3,
+      "orden": 1,
+      "uniforme": 1,
+      "respeto": 1
+    },
+    "total": 15,
+    "updatedAt": "2026-12-06T19:42:33.497Z"
+  },
+  "4B::titanes_rocosos::Miguel": {
+    "key": "4B::titanes_rocosos::Miguel",
+    "section": "4B",
+    "teamId": "titanes_rocosos",
+    "playerName": "Miguel",
+    "cedula": "34104432",
+    "scores": {
+      "respuestas": 8,
+      "reglas": 1,
+      "equipo": 3,
+      "orden": 1,
+      "uniforme": 1,
+      "respeto": 1
+    },
+    "total": 15,
+    "updatedAt": "2026-12-06T19:42:59.580Z"
+  },
+  "4B::lobos_misteriosos::Brayhan": {
+    "key": "4B::lobos_misteriosos::Brayhan",
+    "section": "4B",
+    "teamId": "lobos_misteriosos",
+    "playerName": "Brayhan",
+    "cedula": "34104912",
+    "scores": {
+      "respuestas": 10,
+      "reglas": 1,
+      "equipo": 1,
+      "orden": 2,
+      "uniforme": 1,
+      "respeto": 3
+    },
+    "total": 18,
+    "updatedAt": "2026-12-06T19:44:12.866Z"
+  },
+  "4B::lobos_misteriosos::Daniela": {
+    "key": "4B::lobos_misteriosos::Daniela",
+    "section": "4B",
+    "teamId": "lobos_misteriosos",
+    "playerName": "Daniela",
+    "cedula": "33813557",
+    "scores": {
+      "respuestas": 9,
+      "reglas": 1,
+      "equipo": 1,
+      "orden": 2,
+      "uniforme": 1,
+      "respeto": 3
+    },
+    "total": 17,
+    "updatedAt": "2026-12-06T19:44:58.404Z"
+  },
+  "4B::Vortex::Edixon": {
+    "key": "4B::Vortex::Edixon",
+    "section": "4B",
+    "teamId": "Vortex",
+    "playerName": "Edixon",
+    "cedula": "33813490",
+    "scores": {
+      "respuestas": 10,
+      "reglas": 1,
+      "equipo": 3,
+      "orden": 2,
+      "uniforme": 1,
+      "respeto": 3
+    },
+    "total": 20,
+    "updatedAt": "2026-12-06T19:46:07.508Z"
+  },
+  "4B::Vortex::Freidys": {
+    "key": "4B::Vortex::Freidys",
+    "section": "4B",
+    "teamId": "Vortex",
+    "playerName": "Freidys",
+    "cedula": "33813240",
+    "scores": {
+      "respuestas": 8,
+      "reglas": 1,
+      "equipo": 3,
+      "orden": 1,
+      "uniforme": 1,
+      "respeto": 2
+    },
+    "total": 16,
+    "updatedAt": "2026-12-06T19:46:36.748Z"
+  },
+  "4B::Vortex::Isabel": {
+    "key": "4B::Vortex::Isabel",
+    "section": "4B",
+    "teamId": "Vortex",
+    "playerName": "Isabel",
+    "cedula": "34415020",
+    "scores": {
+      "respuestas": 7,
+      "reglas": 0,
+      "equipo": 3,
+      "orden": 2,
+      "uniforme": 1,
+      "respeto": 1
+    },
+    "total": 14,
+    "updatedAt": "2026-12-06T22:23:49.368Z"
+  },
+  "4B::Vortex::Karla": {
+    "key": "4B::Vortex::Karla",
+    "section": "4B",
+    "teamId": "Vortex",
+    "playerName": "Karla",
+    "cedula": "34266382",
+    "scores": {
+      "respuestas": 8,
+      "reglas": 1,
+      "equipo": 3,
+      "orden": 2,
+      "uniforme": 1,
+      "respeto": 2
+    },
+    "total": 17,
+    "updatedAt": "2026-12-06T22:24:04.065Z"
+  },
+  "4B::rinoflash::Aranza": {
+    "key": "4B::rinoflash::Aranza",
+    "section": "4B",
+    "teamId": "rinoflash",
+    "playerName": "Aranza",
+    "cedula": "34035133",
+    "scores": {
+      "respuestas": 7,
+      "reglas": 1,
+      "equipo": 3,
+      "orden": 2,
+      "uniforme": 1,
+      "respeto": 3
+    },
+    "total": 17,
+    "updatedAt": "2026-12-06T19:50:33.123Z"
+  },
+  "4B::rinoflash::Steffany": {
+    "key": "4B::rinoflash::Steffany",
+    "section": "4B",
+    "teamId": "rinoflash",
+    "playerName": "Steffany",
+    "cedula": "33813725",
+    "scores": {
+      "respuestas": 7,
+      "reglas": 1,
+      "equipo": 3,
+      "orden": 2,
+      "uniforme": 1,
+      "respeto": 3
+    },
+    "total": 17,
+    "updatedAt": "2026-12-06T19:51:30.665Z"
+  },
+  "4B::rinoflash::Zaibeth": {
+    "key": "4B::rinoflash::Zaibeth",
+    "section": "4B",
+    "teamId": "rinoflash",
+    "playerName": "Zaibeth",
+    "cedula": "34449231",
+    "scores": {
+      "respuestas": 7,
+      "reglas": 1,
+      "equipo": 3,
+      "orden": 2,
+      "uniforme": 1,
+      "respeto": 3
+    },
+    "total": 17,
+    "updatedAt": "2026-12-06T19:51:59.668Z"
+  },
+  "4A::leones_cosmicos::Valentina": {
+    "key": "4A::leones_cosmicos::Valentina",
+    "section": "4A",
+    "teamId": "leones_cosmicos",
+    "playerName": "Valentina",
+    "cedula": "33813280",
+    "scores": {
+      "respuestas": 4,
+      "reglas": 1,
+      "equipo": 2,
+      "orden": 2,
+      "uniforme": 1,
+      "respeto": 3
+    },
+    "total": 13,
+    "updatedAt": "2026-12-07T14:56:49.768Z"
+  },
+  "4A::leones_cosmicos::Maikely": {
+    "key": "4A::leones_cosmicos::Maikely",
+    "section": "4A",
+    "teamId": "leones_cosmicos",
+    "playerName": "Maikely",
+    "cedula": "33898365",
+    "scores": {
+      "respuestas": 4,
+      "reglas": 1,
+      "equipo": 2,
+      "orden": 2,
+      "uniforme": 1,
+      "respeto": 3
+    },
+    "total": 13,
+    "updatedAt": "2026-12-07T14:56:37.126Z"
+  },
+  "2D::leones_cosmicos::Arantza": {
+    "key": "2D::leones_cosmicos::Arantza",
+    "section": "2D",
+    "teamId": "leones_cosmicos",
+    "playerName": "Arantza",
+    "cedula": "36428882",
+    "scores": {
+      "respuestas": 4,
+      "reglas": 1,
+      "equipo": 3,
+      "orden": 2,
+      "uniforme": 1,
+      "respeto": 3
+    },
+    "total": 14,
+    "updatedAt": "2026-12-07T15:24:11.798Z"
+  },
+  "2D::leones_cosmicos::Hainery": {
+    "key": "2D::leones_cosmicos::Hainery",
+    "section": "2D",
+    "teamId": "leones_cosmicos",
+    "playerName": "Hainery",
+    "cedula": "36597748",
+    "scores": {
+      "respuestas": 8,
+      "reglas": 1,
+      "equipo": 3,
+      "orden": 2,
+      "uniforme": 1,
+      "respeto": 3
+    },
+    "total": 18,
+    "updatedAt": "2026-12-07T15:31:12.459Z"
+  },
+  "2D::titanes_rocosos::Diks": {
+    "key": "2D::titanes_rocosos::Diks",
+    "section": "2D",
+    "teamId": "titanes_rocosos",
+    "playerName": "Diks",
+    "cedula": "36121212",
+    "scores": {
+      "respuestas": 6,
+      "reglas": 1,
+      "equipo": 3,
+      "orden": 2,
+      "uniforme": 1,
+      "respeto": 3
+    },
+    "total": 16,
+    "updatedAt": "2026-12-07T15:42:27.427Z"
+  },
+  "2D::titanes_rocosos::Heliel": {
+    "key": "2D::titanes_rocosos::Heliel",
+    "section": "2D",
+    "teamId": "titanes_rocosos",
+    "playerName": "Heliel",
+    "cedula": "36550866",
+    "scores": {
+      "respuestas": 6,
+      "reglas": 1,
+      "equipo": 3,
+      "orden": 2,
+      "uniforme": 1,
+      "respeto": 3
+    },
+    "total": 16,
+    "updatedAt": "2026-12-07T15:43:51.433Z"
+  },
+  "2D::titanes_rocosos::Jesus": {
+    "key": "2D::titanes_rocosos::Jesus",
+    "section": "2D",
+    "teamId": "titanes_rocosos",
+    "playerName": "Jesus",
+    "cedula": "35047464",
+    "scores": {
+      "respuestas": 8,
+      "reglas": 1,
+      "equipo": 3,
+      "orden": 2,
+      "uniforme": 1,
+      "respeto": 3
+    },
+    "total": 18,
+    "updatedAt": "2026-12-07T15:44:58.591Z"
+  },
+  "2D::lobos_misteriosos::Juan": {
+    "key": "2D::lobos_misteriosos::Juan",
+    "section": "2D",
+    "teamId": "lobos_misteriosos",
+    "playerName": "Juan",
+    "cedula": "34686434",
+    "scores": {
+      "respuestas": 6,
+      "reglas": 1,
+      "equipo": 3,
+      "orden": 2,
+      "uniforme": 1,
+      "respeto": 3
+    },
+    "total": 16,
+    "updatedAt": "2026-12-07T15:46:10.676Z"
+  },
+  "2D::lobos_misteriosos::Reimar": {
+    "key": "2D::lobos_misteriosos::Reimar",
+    "section": "2D",
+    "teamId": "lobos_misteriosos",
+    "playerName": "Reimar",
+    "cedula": "37107356",
+    "scores": {
+      "respuestas": 5,
+      "reglas": 1,
+      "equipo": 3,
+      "orden": 2,
+      "uniforme": 1,
+      "respeto": 3
+    },
+    "total": 15,
+    "updatedAt": "2026-12-07T15:49:18.392Z"
+  },
+  "2D::lobos_misteriosos::Yohanny": {
+    "key": "2D::lobos_misteriosos::Yohanny",
+    "section": "2D",
+    "teamId": "lobos_misteriosos",
+    "playerName": "Yohanny",
+    "cedula": "34902951",
+    "scores": {
+      "respuestas": 7,
+      "reglas": 1,
+      "equipo": 3,
+      "orden": 2,
+      "uniforme": 1,
+      "respeto": 3
+    },
+    "total": 17,
+    "updatedAt": "2026-12-07T15:50:00.493Z"
+  },
+  "2D::lobos_misteriosos::Yosnelly": {
+    "key": "2D::lobos_misteriosos::Yosnelly",
+    "section": "2D",
+    "teamId": "lobos_misteriosos",
+    "playerName": "Yosnelly",
+    "cedula": "34903465",
+    "scores": {
+      "respuestas": 0,
+      "reglas": 1,
+      "equipo": 3,
+      "orden": 2,
+      "uniforme": 1,
+      "respeto": 3
+    },
+    "total": 10,
+    "updatedAt": "2026-12-07T15:51:35.983Z"
+  },
+  "2D::rinoflash::Darwin": {
+    "key": "2D::rinoflash::Darwin",
+    "section": "2D",
+    "teamId": "rinoflash",
+    "playerName": "Darwin",
+    "cedula": "36751137",
+    "scores": {
+      "respuestas": 3,
+      "reglas": 1,
+      "equipo": 3,
+      "orden": 2,
+      "uniforme": 1,
+      "respeto": 3
+    },
+    "total": 13,
+    "updatedAt": "2026-12-07T15:54:04.493Z"
+  },
+  "2D::rinoflash::Irak": {
+    "key": "2D::rinoflash::Irak",
+    "section": "2D",
+    "teamId": "rinoflash",
+    "playerName": "Irak",
+    "cedula": "37723043",
+    "scores": {
+      "respuestas": 8,
+      "reglas": 1,
+      "equipo": 3,
+      "orden": 2,
+      "uniforme": 1,
+      "respeto": 3
+    },
+    "total": 18,
+    "updatedAt": "2026-12-07T15:55:16.807Z"
+  },
+  "2D::rinoflash::Wilfredo": {
+    "key": "2D::rinoflash::Wilfredo",
+    "section": "2D",
+    "teamId": "rinoflash",
+    "playerName": "Wilfredo",
+    "cedula": "34173971",
+    "scores": {
+      "respuestas": 7,
+      "reglas": 1,
+      "equipo": 3,
+      "orden": 2,
+      "uniforme": 1,
+      "respeto": 3
+    },
+    "total": 17,
+    "updatedAt": "2026-12-07T15:55:49.803Z"
+  },
+  "2D::Vortex::Greivis": {
+    "key": "2D::Vortex::Greivis",
+    "section": "2D",
+    "teamId": "Vortex",
+    "playerName": "Greivis",
+    "cedula": "34767926",
+    "scores": {
+      "respuestas": 6,
+      "reglas": 1,
+      "equipo": 2,
+      "orden": 2,
+      "uniforme": 1,
+      "respeto": 3
+    },
+    "total": 15,
+    "updatedAt": "2026-12-07T15:58:44.557Z"
+  },
+  "2D::Vortex::Keily": {
+    "key": "2D::Vortex::Keily",
+    "section": "2D",
+    "teamId": "Vortex",
+    "playerName": "Keily",
+    "cedula": "37856672",
+    "scores": {
+      "respuestas": 3,
+      "reglas": 1,
+      "equipo": 3,
+      "orden": 2,
+      "uniforme": 1,
+      "respeto": 3
+    },
+    "total": 13,
+    "updatedAt": "2026-12-07T16:00:37.515Z"
+  },
+  "2D::Vortex::Maria": {
+    "key": "2D::Vortex::Maria",
+    "section": "2D",
+    "teamId": "Vortex",
+    "playerName": "Maria",
+    "cedula": "34174166",
+    "scores": {
+      "respuestas": 4,
+      "reglas": 1,
+      "equipo": 3,
+      "orden": 2,
+      "uniforme": 1,
+      "respeto": 3
+    },
+    "total": 14,
+    "updatedAt": "2026-12-07T16:02:38.889Z"
+  }
+}

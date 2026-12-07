@@ -1,0 +1,1006 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+        content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+    <meta name="theme-color" content="#090d16">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <title>Consulta tu Nota - Debate</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700;800&family=Inter:wght@400;600;700;800&display=swap"
+        rel="stylesheet">
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            -webkit-tap-highlight-color: transparent;
+        }
+
+        html,
+        body {
+            width: 100%;
+            min-height: 100vh;
+            min-height: 100dvh;
+            background: #090d16;
+            color: #f8fafc;
+            font-family: 'Fredoka', 'Inter', sans-serif;
+            overflow-x: hidden;
+        }
+
+        .hidden {
+            display: none !important;
+        }
+
+        /* === PANTALLA 1: INGRESO DE CÉDULA (MOBILE-FIRST) === */
+        .entry-screen {
+            min-height: 100vh;
+            min-height: 100dvh;
+            width: 100%;
+            background:
+                radial-gradient(circle at 50% 18%, rgba(56, 189, 248, 0.16) 0%, transparent 55%),
+                radial-gradient(circle at 50% 85%, rgba(37, 99, 235, 0.1) 0%, transparent 50%),
+                #090d16;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: max(18px, env(safe-area-inset-top)) 18px max(22px, env(safe-area-inset-bottom));
+        }
+
+        .entry-card {
+            width: 100%;
+            max-width: 400px;
+            background: rgba(15, 23, 42, 0.92);
+            border: 1.5px solid rgba(56, 189, 248, 0.35);
+            border-radius: 26px;
+            padding: 30px 22px 26px;
+            box-shadow: 0 24px 60px rgba(0, 0, 0, 0.78), 0 0 40px rgba(56, 189, 248, 0.1);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+            gap: 16px;
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+        }
+
+        .entry-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            padding: 6px 14px;
+            border-radius: 999px;
+            background: rgba(56, 189, 248, 0.12);
+            border: 1px solid rgba(56, 189, 248, 0.35);
+            color: #38bdf8;
+            font-size: 0.78rem;
+            font-weight: 700;
+            letter-spacing: 0.5px;
+        }
+
+        .entry-title {
+            font-size: 1.9rem;
+            font-weight: 800;
+            line-height: 1.15;
+            background: linear-gradient(180deg, #ffffff 15%, #bae6fd 100%);
+            -webkit-background-clip: text;
+            background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .entry-subtitle {
+            font-family: 'Inter', sans-serif;
+            font-size: 0.9rem;
+            color: #94a3b8;
+            line-height: 1.45;
+        }
+
+        .cedula-form {
+            width: 100%;
+            display: flex;
+            flex-direction: column;
+            gap: 14px;
+            margin-top: 4px;
+        }
+
+        .cedula-input {
+            width: 100%;
+            background: #090d16;
+            border: 2px solid rgba(148, 163, 184, 0.28);
+            border-radius: 16px;
+            color: #ffffff;
+            font-family: 'Inter', sans-serif;
+            font-size: 1.3rem;
+            font-weight: 800;
+            letter-spacing: 1.5px;
+            text-align: center;
+            padding: 15px 16px;
+            outline: none;
+            transition: border-color 0.2s ease, box-shadow 0.2s ease;
+        }
+
+        .cedula-input::placeholder {
+            color: #475569;
+            font-weight: 600;
+            letter-spacing: 0.5px;
+            font-size: 1rem;
+        }
+
+        .cedula-input:focus {
+            border-color: #38bdf8;
+            box-shadow: 0 0 0 4px rgba(56, 189, 248, 0.18);
+        }
+
+        .btn-consultar {
+            width: 100%;
+            border: none;
+            border-radius: 16px;
+            padding: 15px 20px;
+            font-family: 'Fredoka', sans-serif;
+            font-size: 1.15rem;
+            font-weight: 800;
+            color: #090d16;
+            background: linear-gradient(135deg, #38bdf8 0%, #60a5fa 55%, #fbbf24 100%);
+            cursor: pointer;
+            box-shadow: 0 10px 28px rgba(56, 189, 248, 0.3);
+            transition: transform 0.15s ease;
+        }
+
+        .btn-consultar:active {
+            transform: scale(0.97);
+        }
+
+        .btn-consultar:disabled {
+            opacity: 0.65;
+            cursor: wait;
+        }
+
+        .entry-error {
+            font-family: 'Inter', sans-serif;
+            font-size: 0.85rem;
+            font-weight: 600;
+            color: #fca5a5;
+            background: rgba(239, 68, 68, 0.14);
+            border: 1px solid rgba(239, 68, 68, 0.38);
+            border-radius: 12px;
+            padding: 10px 12px;
+            display: none;
+        }
+
+        .entry-error.visible {
+            display: block;
+        }
+
+        /* === PANTALLA 2: VIDEO FULLSCREEN + DESTELLO AZUL + NOTA CENTRADA === */
+        .stage-screen {
+            position: fixed;
+            inset: 0;
+            width: 100vw;
+            height: 100vh;
+            height: 100dvh;
+            background: #090d16;
+            z-index: 9999;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            overflow: hidden;
+        }
+
+        .nota-video {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            background: #090d16;
+            display: block;
+        }
+
+        @media (min-aspect-ratio: 3/4) {
+            .nota-video {
+                max-width: 520px;
+                object-fit: contain;
+            }
+        }
+
+        .stage-top-controls {
+            position: fixed;
+            top: max(14px, env(safe-area-inset-top));
+            left: 14px;
+            right: 14px;
+            z-index: 140;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            pointer-events: none;
+        }
+
+        .stage-pill-btn {
+            pointer-events: auto;
+            background: rgba(9, 13, 22, 0.72);
+            border: 1px solid rgba(255, 255, 255, 0.22);
+            color: #f8fafc;
+            padding: 8px 14px;
+            border-radius: 999px;
+            font-family: 'Inter', sans-serif;
+            font-size: 0.8rem;
+            font-weight: 700;
+            cursor: pointer;
+            backdrop-filter: blur(10px);
+            -webkit-backdrop-filter: blur(10px);
+        }
+
+        /* Destello azul de transición al terminar el video */
+        .blue-flash-fx {
+            position: fixed;
+            inset: 0;
+            background: radial-gradient(circle at center, rgba(186, 230, 253, 0.95) 0%, rgba(56, 189, 248, 0.75) 42%, rgba(9, 13, 22, 0) 80%);
+            z-index: 135;
+            pointer-events: none;
+            opacity: 0;
+        }
+
+        .blue-flash-fx.active {
+            animation: blueFlashPop 0.65s ease-out forwards;
+        }
+
+        @keyframes blueFlashPop {
+            0% {
+                opacity: 0;
+                transform: scale(0.85);
+            }
+            25% {
+                opacity: 1;
+                transform: scale(1.06);
+            }
+            100% {
+                opacity: 0;
+                transform: scale(1.25);
+            }
+        }
+
+        /* Vista central de la nota (aparece al cerrar el video) */
+        .grade-center-stage {
+            position: relative;
+            z-index: 120;
+            width: 100%;
+            height: 100%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: max(64px, env(safe-area-inset-top)) 18px max(24px, env(safe-area-inset-bottom));
+            overflow-y: auto;
+            background:
+                radial-gradient(circle at 50% 42%, rgba(56, 189, 248, 0.2) 0%, rgba(15, 23, 42, 0.35) 45%, #090d16 80%);
+            animation: gradeStageIn 0.55s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+        }
+
+        @keyframes gradeStageIn {
+            0% {
+                opacity: 0;
+                transform: scale(0.9);
+            }
+            100% {
+                opacity: 1;
+                transform: scale(1);
+            }
+        }
+
+        .grade-hero-card {
+            width: 100%;
+            max-width: 390px;
+            background: rgba(15, 23, 42, 0.9);
+            border: 1.5px solid rgba(56, 189, 248, 0.45);
+            border-radius: 28px;
+            padding: 28px 22px 24px;
+            box-shadow: 0 24px 65px rgba(0, 0, 0, 0.85), 0 0 48px rgba(56, 189, 248, 0.2);
+            backdrop-filter: blur(18px);
+            -webkit-backdrop-filter: blur(18px);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+            gap: 16px;
+        }
+
+        .grade-student-name {
+            font-size: 1.55rem;
+            font-weight: 800;
+            color: #ffffff;
+            line-height: 1.15;
+        }
+
+        .grade-student-meta {
+            font-family: 'Inter', sans-serif;
+            font-size: 0.85rem;
+            font-weight: 700;
+            color: #38bdf8;
+            margin-top: 4px;
+        }
+
+        .grade-score-orbital-wrap {
+            position: relative;
+            width: 228px;
+            height: 228px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 2px 0;
+        }
+
+        .grade-orbit-canvas {
+            position: absolute;
+            inset: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            z-index: 1;
+        }
+
+        .grade-score-circle {
+            position: relative;
+            z-index: 2;
+            width: 164px;
+            height: 164px;
+            border-radius: 50%;
+            background: radial-gradient(circle at 50% 35%, rgba(56, 189, 248, 0.28), rgba(15, 23, 42, 0.96));
+            border: 3px solid #38bdf8;
+            box-shadow: 0 0 36px rgba(56, 189, 248, 0.35), inset 0 0 24px rgba(56, 189, 248, 0.18);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            animation: scoreCirclePulse 2.6s ease-in-out infinite alternate;
+        }
+
+        @keyframes scoreCirclePulse {
+            0% {
+                box-shadow: 0 0 28px rgba(56, 189, 248, 0.32), inset 0 0 18px rgba(56, 189, 248, 0.15);
+                transform: scale(1);
+            }
+            100% {
+                box-shadow: 0 0 46px rgba(56, 189, 248, 0.6), inset 0 0 28px rgba(56, 189, 248, 0.28);
+                transform: scale(1.025);
+            }
+        }
+
+        .grade-score-label {
+            font-family: 'Inter', sans-serif;
+            font-size: 0.72rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
+            color: #bae6fd;
+        }
+
+        .grade-score-num {
+            font-size: 3.5rem;
+            font-weight: 800;
+            line-height: 1;
+            color: #fbbf24;
+            text-shadow: 0 0 24px rgba(251, 191, 36, 0.45);
+            margin-top: 2px;
+        }
+
+        .grade-score-max {
+            font-family: 'Inter', sans-serif;
+            font-size: 0.82rem;
+            font-weight: 700;
+            color: #94a3b8;
+            margin-top: 2px;
+        }
+
+        .btn-ver-detalle {
+            width: 100%;
+            border: none;
+            border-radius: 16px;
+            padding: 14px 18px;
+            font-family: 'Fredoka', sans-serif;
+            font-size: 1.08rem;
+            font-weight: 800;
+            color: #090d16;
+            background: linear-gradient(135deg, #38bdf8 0%, #60a5fa 100%);
+            cursor: pointer;
+            box-shadow: 0 10px 26px rgba(56, 189, 248, 0.3);
+            transition: transform 0.15s ease;
+        }
+
+        .btn-ver-detalle:active {
+            transform: scale(0.97);
+        }
+
+        /* Cuadro de indicadores (oculto hasta pulsar "Ver detalle") */
+        .grade-detail-box {
+            width: 100%;
+            background: rgba(9, 13, 22, 0.78);
+            border: 1px solid rgba(56, 189, 248, 0.25);
+            border-radius: 18px;
+            padding: 12px;
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            animation: detailFadeIn 0.3s ease-out forwards;
+        }
+
+        @keyframes detailFadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(-6px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .grade-detail-title {
+            font-family: 'Inter', sans-serif;
+            font-size: 0.78rem;
+            font-weight: 700;
+            color: #bae6fd;
+            text-transform: uppercase;
+            letter-spacing: 0.8px;
+        }
+
+        .grade-breakdown {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 8px;
+        }
+
+        .grade-ind-chip {
+            background: rgba(15, 23, 42, 0.92);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 12px;
+            padding: 8px 10px;
+            text-align: center;
+        }
+
+        .grade-ind-label {
+            font-family: 'Inter', sans-serif;
+            font-size: 0.7rem;
+            color: #94a3b8;
+            font-weight: 600;
+        }
+
+        .grade-ind-val {
+            font-size: 1rem;
+            font-weight: 800;
+            color: #f8fafc;
+            margin-top: 2px;
+        }
+
+        .grade-actions {
+            width: 100%;
+            display: flex;
+            gap: 8px;
+            margin-top: 2px;
+        }
+
+        .grade-action-btn {
+            flex: 1;
+            border: 1px solid rgba(255, 255, 255, 0.16);
+            background: rgba(30, 41, 59, 0.85);
+            color: #e2e8f0;
+            border-radius: 14px;
+            padding: 10px 12px;
+            font-family: 'Inter', sans-serif;
+            font-size: 0.82rem;
+            font-weight: 700;
+            cursor: pointer;
+        }
+    </style>
+</head>
+
+<body>
+    <!-- PANTALLA 1: INGRESO DE CÉDULA -->
+    <main id="entry-screen" class="entry-screen">
+        <section class="entry-card">
+            <div class="entry-badge">🎓 DEBATE • RESULTADOS OFICIALES</div>
+            <h1 class="entry-title">Consulta tu Nota</h1>
+            <p class="entry-subtitle">
+                Ingresa tu número de cédula de identidad para ver tu calificación en pantalla completa.
+            </p>
+
+            <form id="cedula-form" class="cedula-form" novalidate>
+                <input type="text" id="cedula-input" class="cedula-input" inputmode="numeric" autocomplete="off"
+                    placeholder="Ej: 33813830">
+                <div id="entry-error" class="entry-error"></div>
+                <button type="submit" id="btn-consultar" class="btn-consultar">
+                    Ver mi Nota 🚀
+                </button>
+            </form>
+        </section>
+    </main>
+
+    <!-- PANTALLA 2: ANIMACIÓN EN PANTALLA COMPLETA -> DESTELLO AZUL -> NOTA CENTRADA -->
+    <section id="stage-screen" class="stage-screen hidden">
+        <div class="stage-top-controls">
+            <button type="button" class="stage-pill-btn" onclick="volverAlInicio()">← Cambiar cédula</button>
+            <button type="button" id="btn-toggle-mute" class="stage-pill-btn" onclick="toggleVideoAudio()">🔊 Sonido</button>
+        </div>
+
+        <video id="nota-video" class="nota-video" playsinline webkit-playsinline preload="auto">
+            <source src="Animaciones/nota.webm" type="video/webm">
+            <source src="Animaciones/nota.mp4" type="video/mp4">
+        </video>
+
+        <div id="blue-flash-fx" class="blue-flash-fx"></div>
+
+        <div id="grade-center-stage" class="grade-center-stage hidden">
+            <div class="grade-hero-card">
+                <div>
+                    <div id="res-name" class="grade-student-name">Estudiante</div>
+                    <div id="res-meta" class="grade-student-meta">Equipo • Sección</div>
+                </div>
+
+                <div class="grade-score-orbital-wrap">
+                    <canvas id="grade-orbit-canvas" class="grade-orbit-canvas"></canvas>
+                    <div class="grade-score-circle">
+                        <div class="grade-score-label">Tu Nota</div>
+                        <div id="res-total" class="grade-score-num">0</div>
+                        <div class="grade-score-max">de 20 puntos</div>
+                    </div>
+                </div>
+
+                <button type="button" id="btn-ver-detalle" class="btn-ver-detalle" onclick="toggleDetalleIndicadores()">
+                    Ver detalle 📊
+                </button>
+
+                <div id="grade-detail-box" class="grade-detail-box hidden">
+                    <div class="grade-detail-title">Desglose de Indicadores</div>
+                    <div id="res-breakdown" class="grade-breakdown"></div>
+                </div>
+
+                <div class="grade-actions">
+                    <button type="button" class="grade-action-btn" onclick="repetirAnimacion()">🔄 Repetir video</button>
+                    <button type="button" class="grade-action-btn" onclick="volverAlInicio()">🪪 Otra cédula</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script>
+        const TEAM_NAMES = {
+            leones_cosmicos: 'Leones Cósmicos',
+            titanes_rocosos: 'Titanes Rocosos',
+            lobos_misteriosos: 'Lobos Misteriosos',
+            rinoflash: 'Rinoflash',
+            vortex: 'Vortex',
+            Vortex: 'Vortex'
+        };
+
+        const TEAM_COLORS = {
+            leones_cosmicos: '#f472b6',
+            titanes_rocosos: '#f97316',
+            lobos_misteriosos: '#cbd5e1',
+            rinoflash: '#a855f7',
+            vortex: '#38bdf8',
+            Vortex: '#38bdf8'
+        };
+
+        let _staticStoreCache = null;
+        let _orbitRaf = null;
+        let _selectionSfx = null;
+        let _bgNotasAudio = null;
+
+        function stopGradeAudios() {
+            if (_selectionSfx) {
+                try { _selectionSfx.pause(); _selectionSfx.currentTime = 0; } catch (e) { }
+                _selectionSfx.onended = null;
+                _selectionSfx = null;
+            }
+            if (_bgNotasAudio) {
+                try { _bgNotasAudio.pause(); _bgNotasAudio.currentTime = 0; } catch (e) { }
+                _bgNotasAudio = null;
+            }
+        }
+
+        function playGradeRevealAudio() {
+            stopGradeAudios();
+            try {
+                _selectionSfx = new Audio('Animaciones/seleccion.mp3');
+                _selectionSfx.volume = 1.0;
+
+                const startBgLoop = () => {
+                    if (_bgNotasAudio) return;
+                    _bgNotasAudio = new Audio('Animaciones/bg_notas.mp3');
+                    _bgNotasAudio.loop = true;
+                    _bgNotasAudio.volume = 0.6;
+                    _bgNotasAudio.play().catch(() => { });
+                };
+
+                _selectionSfx.onended = startBgLoop;
+                _selectionSfx.play().catch(() => {
+                    startBgLoop();
+                });
+            } catch (e) { }
+        }
+
+        function stopScoreCircleFX() {
+            if (_orbitRaf) {
+                cancelAnimationFrame(_orbitRaf);
+                _orbitRaf = null;
+            }
+        }
+
+        function startScoreCircleFX() {
+            stopScoreCircleFX();
+            const canvas = document.getElementById('grade-orbit-canvas');
+            if (!canvas) return;
+            const ctx = canvas.getContext('2d');
+            const size = 228;
+            const dpr = Math.min(window.devicePixelRatio || 1, 2);
+            canvas.width = size * dpr;
+            canvas.height = size * dpr;
+            ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+
+            const cx = size / 2;
+            const cy = size / 2;
+            const radius = 84;
+            const particles = [];
+            let angle = -Math.PI / 2;
+
+            const spawnRimParticle = (ang, boosted = false) => {
+                const px = cx + Math.cos(ang) * radius;
+                const py = cy + Math.sin(ang) * radius;
+                const spread = (Math.random() - 0.5) * 0.65;
+                const speed = boosted ? (0.9 + Math.random() * 1.4) : (0.45 + Math.random() * 0.9);
+                const outAng = ang + spread;
+                particles.push({
+                    x: px,
+                    y: py,
+                    vx: Math.cos(outAng) * speed,
+                    vy: Math.sin(outAng) * speed,
+                    size: boosted ? (1.8 + Math.random() * 2.2) : (1.1 + Math.random() * 1.6),
+                    life: 1,
+                    decay: boosted ? (0.018 + Math.random() * 0.015) : (0.014 + Math.random() * 0.015),
+                    color: Math.random() > 0.22 ? '#38bdf8' : (Math.random() > 0.5 ? '#bae6fd' : '#fbbf24')
+                });
+            };
+
+            const drawOpticalFlare = (x, y, rot) => {
+                ctx.save();
+                ctx.translate(x, y);
+                ctx.globalCompositeOperation = 'lighter';
+
+                // Halo radial azul/blanco
+                const halo = ctx.createRadialGradient(0, 0, 0, 0, 0, 24);
+                halo.addColorStop(0, 'rgba(255, 255, 255, 0.98)');
+                halo.addColorStop(0.25, 'rgba(186, 230, 253, 0.85)');
+                halo.addColorStop(0.55, 'rgba(56, 189, 248, 0.42)');
+                halo.addColorStop(1, 'rgba(56, 189, 248, 0)');
+                ctx.fillStyle = halo;
+                ctx.beginPath();
+                ctx.arc(0, 0, 24, 0, Math.PI * 2);
+                ctx.fill();
+
+                // Destello óptico horizontal anamórfico + cruz suave
+                ctx.rotate(rot);
+                const streak = ctx.createLinearGradient(-26, 0, 26, 0);
+                streak.addColorStop(0, 'rgba(56, 189, 248, 0)');
+                streak.addColorStop(0.5, 'rgba(255, 255, 255, 0.92)');
+                streak.addColorStop(1, 'rgba(56, 189, 248, 0)');
+                ctx.fillStyle = streak;
+                ctx.beginPath();
+                ctx.ellipse(0, 0, 26, 2.2, 0, 0, Math.PI * 2);
+                ctx.fill();
+
+                ctx.beginPath();
+                ctx.ellipse(0, 0, 1.8, 12, 0, 0, Math.PI * 2);
+                ctx.fillStyle = 'rgba(186, 230, 253, 0.75)';
+                ctx.fill();
+
+                ctx.restore();
+            };
+
+            const frame = () => {
+                ctx.clearRect(0, 0, size, size);
+                angle += 0.032;
+
+                // Estela luminosa del destello principal
+                for (let s = 18; s >= 1; s--) {
+                    const a = angle - s * 0.045;
+                    const tx = cx + Math.cos(a) * radius;
+                    const ty = cy + Math.sin(a) * radius;
+                    const alpha = (1 - s / 19) * 0.45;
+                    ctx.fillStyle = `rgba(56, 189, 248, ${alpha})`;
+                    ctx.beginPath();
+                    ctx.arc(tx, ty, (1 - s / 20) * 4.2, 0, Math.PI * 2);
+                    ctx.fill();
+                }
+
+                // Partículas saliendo del borde (del destello y alrededor del círculo)
+                if (particles.length < 70) {
+                    spawnRimParticle(angle, true);
+                    if (Math.random() > 0.35) {
+                        spawnRimParticle(Math.random() * Math.PI * 2, false);
+                    }
+                }
+
+                for (let i = particles.length - 1; i >= 0; i--) {
+                    const p = particles[i];
+                    p.x += p.vx;
+                    p.y += p.vy;
+                    p.life -= p.decay;
+                    if (p.life <= 0) {
+                        particles.splice(i, 1);
+                        continue;
+                    }
+                    ctx.save();
+                    ctx.globalAlpha = Math.max(0, p.life);
+                    ctx.fillStyle = p.color;
+                    ctx.shadowColor = p.color;
+                    ctx.shadowBlur = 8;
+                    ctx.beginPath();
+                    ctx.arc(p.x, p.y, p.size * p.life + 0.5, 0, Math.PI * 2);
+                    ctx.fill();
+                    ctx.restore();
+                }
+
+                // Optical flare principal + destello secundario opuesto
+                const fx = cx + Math.cos(angle) * radius;
+                const fy = cy + Math.sin(angle) * radius;
+                drawOpticalFlare(fx, fy, angle + Math.PI / 2);
+
+                const oppAng = angle + Math.PI;
+                const ox = cx + Math.cos(oppAng) * radius;
+                const oy = cy + Math.sin(oppAng) * radius;
+                ctx.save();
+                ctx.globalAlpha = 0.55;
+                drawOpticalFlare(ox, oy, oppAng + Math.PI / 2);
+                ctx.restore();
+
+                _orbitRaf = requestAnimationFrame(frame);
+            };
+
+            _orbitRaf = requestAnimationFrame(frame);
+        }
+
+        function normalizeCedula(val) {
+            return String(val || '').replace(/[^0-9]/g, '').trim();
+        }
+
+        function showError(msg) {
+            const err = document.getElementById('entry-error');
+            if (!err) return;
+            err.textContent = msg;
+            err.classList.add('visible');
+        }
+
+        function clearError() {
+            const err = document.getElementById('entry-error');
+            if (err) {
+                err.textContent = '';
+                err.classList.remove('visible');
+            }
+        }
+
+        async function fetchByCedula(rawCedula) {
+            const clean = normalizeCedula(rawCedula);
+            if (!clean) return null;
+
+            // 1. Intentar API del servidor local
+            try {
+                const res = await fetch('/api/nota/' + encodeURIComponent(clean));
+                if (res.ok) {
+                    const data = await res.json();
+                    if (data && data.ok && data.entry) return data.entry;
+                } else if (res.status === 404) {
+                    const errData = await res.json().catch(() => null);
+                    if (errData && errData.notFound) return null;
+                }
+            } catch (e) { }
+
+            // 2. Fallback estático para despliegue en la nube
+            if (!_staticStoreCache) {
+                const urls = ['./saves/rubrica/evaluaciones.json', './evaluaciones.json'];
+                for (const url of urls) {
+                    try {
+                        const r = await fetch(url, { cache: 'no-store' });
+                        if (r.ok) {
+                            _staticStoreCache = await r.json();
+                            break;
+                        }
+                    } catch (e) { }
+                }
+            }
+
+            if (_staticStoreCache && typeof _staticStoreCache === 'object') {
+                const list = Object.values(_staticStoreCache);
+                return list.find(ev => ev && normalizeCedula(ev.cedula) === clean) || null;
+            }
+            return null;
+        }
+
+        async function enterFullscreenSafely() {
+            const el = document.documentElement;
+            try {
+                if (el.requestFullscreen) {
+                    await el.requestFullscreen();
+                } else if (el.webkitRequestFullscreen) {
+                    el.webkitRequestFullscreen();
+                }
+            } catch (e) { }
+        }
+
+        function exitFullscreenSafely() {
+            try {
+                if (document.fullscreenElement && document.exitFullscreen) {
+                    document.exitFullscreen();
+                } else if (document.webkitFullscreenElement && document.webkitExitFullscreen) {
+                    document.webkitExitFullscreen();
+                }
+            } catch (e) { }
+        }
+
+        function renderStudentGrade(entry) {
+            const teamName = TEAM_NAMES[entry.teamId] || entry.teamId || 'Equipo';
+            const teamColor = TEAM_COLORS[entry.teamId] || '#38bdf8';
+
+            document.getElementById('res-name').textContent = entry.playerName || 'Estudiante';
+            const metaEl = document.getElementById('res-meta');
+            metaEl.textContent = `${teamName} • Sección ${entry.section || '—'}`;
+            metaEl.style.color = teamColor;
+            document.getElementById('res-total').textContent = entry.total ?? 0;
+
+            const sc = entry.scores || {};
+            const items = [
+                { label: 'Respuestas', val: `${sc.respuestas ?? 0} / 10` },
+                { label: 'Reglas', val: `${sc.reglas ?? 0} / 1` },
+                { label: 'Trabajo en equipo', val: `${sc.equipo ?? 0} / 3` },
+                { label: 'Orden', val: `${sc.orden ?? 0} / 2` },
+                { label: 'Uniforme', val: `${sc.uniforme ?? 0} / 1` },
+                { label: 'Respeto', val: `${sc.respeto ?? 0} / 3` }
+            ];
+            document.getElementById('res-breakdown').innerHTML = items.map(it => `
+                <div class="grade-ind-chip">
+                    <div class="grade-ind-label">${it.label}</div>
+                    <div class="grade-ind-val">${it.val}</div>
+                </div>
+            `).join('');
+
+            // Ocultar el detalle hasta que el estudiante pulse "Ver detalle"
+            document.getElementById('grade-detail-box')?.classList.add('hidden');
+            const detBtn = document.getElementById('btn-ver-detalle');
+            if (detBtn) detBtn.textContent = 'Ver detalle 📊';
+        }
+
+        function toggleDetalleIndicadores() {
+            const box = document.getElementById('grade-detail-box');
+            const btn = document.getElementById('btn-ver-detalle');
+            if (!box) return;
+            const isHidden = box.classList.toggle('hidden');
+            if (btn) btn.textContent = isHidden ? 'Ver detalle 📊' : 'Ocultar detalle ▲';
+        }
+
+        function finishVideoAndShowCenterGrade() {
+            const video = document.getElementById('nota-video');
+            const flash = document.getElementById('blue-flash-fx');
+            const centerStage = document.getElementById('grade-center-stage');
+            const muteBtn = document.getElementById('btn-toggle-mute');
+
+            if (flash) {
+                flash.classList.remove('active');
+                void flash.offsetWidth;
+                flash.classList.add('active');
+            }
+            if (video) {
+                video.pause();
+                video.classList.add('hidden');
+            }
+            if (muteBtn) muteBtn.classList.add('hidden');
+            if (centerStage) centerStage.classList.remove('hidden');
+            startScoreCircleFX();
+            playGradeRevealAudio();
+        }
+
+        function startNotaVideo() {
+            stopScoreCircleFX();
+            stopGradeAudios();
+            const video = document.getElementById('nota-video');
+            const centerStage = document.getElementById('grade-center-stage');
+            const muteBtn = document.getElementById('btn-toggle-mute');
+            const flash = document.getElementById('blue-flash-fx');
+
+            if (flash) flash.classList.remove('active');
+            if (centerStage) centerStage.classList.add('hidden');
+            if (muteBtn) muteBtn.classList.remove('hidden');
+
+            if (!video) {
+                finishVideoAndShowCenterGrade();
+                return;
+            }
+
+            video.classList.remove('hidden');
+            video.pause();
+            video.currentTime = 0;
+            video.muted = false;
+            if (muteBtn) muteBtn.textContent = '🔊 Sonido';
+
+            video.onended = () => {
+                finishVideoAndShowCenterGrade();
+            };
+
+            video.onerror = () => {
+                finishVideoAndShowCenterGrade();
+            };
+
+            video.play().catch(() => {
+                video.muted = true;
+                if (muteBtn) muteBtn.textContent = '🔇 Activar sonido';
+                video.play().catch(() => finishVideoAndShowCenterGrade());
+            });
+        }
+
+        function toggleVideoAudio() {
+            const video = document.getElementById('nota-video');
+            const muteBtn = document.getElementById('btn-toggle-mute');
+            if (!video) return;
+            video.muted = !video.muted;
+            if (muteBtn) muteBtn.textContent = video.muted ? '🔇 Activar sonido' : '🔊 Sonido';
+        }
+
+        function repetirAnimacion() {
+            document.getElementById('grade-detail-box')?.classList.add('hidden');
+            const detBtn = document.getElementById('btn-ver-detalle');
+            if (detBtn) detBtn.textContent = 'Ver detalle 📊';
+            startNotaVideo();
+        }
+
+        function volverAlInicio() {
+            stopScoreCircleFX();
+            stopGradeAudios();
+            const video = document.getElementById('nota-video');
+            if (video) {
+                video.pause();
+                video.currentTime = 0;
+                video.classList.remove('hidden');
+            }
+            document.getElementById('grade-center-stage')?.classList.add('hidden');
+            document.getElementById('stage-screen')?.classList.add('hidden');
+            document.getElementById('entry-screen')?.classList.remove('hidden');
+        }
+
+        document.getElementById('cedula-form').addEventListener('submit', async (e) => {
+            e.preventDefault();
+            clearError();
+
+            const inp = document.getElementById('cedula-input');
+            const btn = document.getElementById('btn-consultar');
+            const raw = inp ? inp.value.trim() : '';
+            const clean = normalizeCedula(raw);
+
+            if (!clean) {
+                showError('Por favor ingresa tu número de cédula.');
+                if (inp) inp.focus();
+                return;
+            }
+            if (clean.length < 5) {
+                showError('El número de cédula parece estar incompleto o mal escrito. Verifícalo e intenta de nuevo.');
+                if (inp) inp.focus();
+                return;
+            }
+
+            if (btn) btn.disabled = true;
+            const entry = await fetchByCedula(clean);
+            if (btn) btn.disabled = false;
+
+            if (!entry) {
+                showError('No encontramos ninguna nota registrada con esa cédula. Verifica los números e intenta de nuevo.');
+                if (inp) inp.focus();
+                return;
+            }
+
+            renderStudentGrade(entry);
+            document.getElementById('entry-screen').classList.add('hidden');
+            document.getElementById('stage-screen').classList.remove('hidden');
+            startNotaVideo();
+        });
+    </script>
+</body>
+
+</html>
