@@ -1101,5 +1101,22 @@
     },
     "total": 14,
     "updatedAt": "2026-12-07T16:02:38.889Z"
+  },
+  "2D::rinoflash::Angel": {
+    "key": "2D::rinoflash::Angel",
+    "section": "2D",
+    "teamId": "rinoflash",
+    "playerName": "Angel",
+    "cedula": "36632269",
+    "scores": {
+      "respuestas": 6,
+      "reglas": 1,
+      "equipo": 0,
+      "orden": 1,
+      "uniforme": 1,
+      "respeto": 1
+    },
+    "total": 10,
+    "updatedAt": "2026-12-08T17:32:03.153Z"
   }
 }
